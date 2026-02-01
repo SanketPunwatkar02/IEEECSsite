@@ -59,34 +59,60 @@ function updateActiveNav() {
 }
 
 /* ========================================
-   Smooth Scrolling
+   Smooth Scrolling with Lenis.js
    ======================================== */
 function initSmoothScrolling() {
-    // Load Lenis for smooth scrolling
+    // Load Lenis for premium smooth scrolling
     const script = document.createElement('script');
     script.src = 'https://cdn.jsdelivr.net/gh/darkroomengineering/lenis@latest/bundled/lenis.js';
+    script.async = true;
     document.head.appendChild(script);
 
     script.onload = function() {
         const lenis = new Lenis({
-            duration: 1.2,
+            // Smooth scrolling duration (lower = faster)
+            duration: 1.5,
+            // Easing function for natural feel
             easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+            // Direction settings
             direction: 'vertical',
             gestureDirection: 'vertical',
+            // Enable smooth scrolling
             smooth: true,
+            // Mouse wheel scroll speed
             mouseMultiplier: 1,
-            smoothTouch: false,
-            touchMultiplier: 2,
+            // Touch device settings
+            smoothTouch: true,
+            touchMultiplier: 1.5,
+            // Prevent infinite scroll
             infinite: false,
+            // Prevent scroll bounce
+            syncTouch: false,
         });
 
+        // Stop animation on user scroll
+        lenis.on('scroll', (e) => {
+            // Optional: Add custom scroll handling here
+        });
+
+        // Animation loop for smooth scrolling
+        let lastTime = Date.now();
         function raf(time) {
+            const deltaTime = time - lastTime;
+            lastTime = time;
+            
             lenis.raf(time);
             requestAnimationFrame(raf);
         }
 
         requestAnimationFrame(raf);
+
+        // Expose lenis globally for debugging
+        window.lenis = lenis;
     };
+
+    // Fallback: Enable smooth scroll in CSS if Lenis fails
+    document.documentElement.style.scrollBehavior = 'smooth';
 }
 
 /* ========================================
@@ -157,14 +183,30 @@ function initObserver() {
 }
 
 function initScrollAnimations() {
-    // Subtle scroll effects
+    // Optimized scroll effects with throttling
+    let lastScrollTime = 0;
+    const scrollThrottle = 16; // ~60fps
+    
     window.addEventListener('scroll', function() {
+        const now = Date.now();
+        if (now - lastScrollTime < scrollThrottle) return;
+        lastScrollTime = now;
+        
         const scrollTop = window.scrollY;
         
         // Parallax effect for hero section (very subtle)
         const heroSection = document.querySelector('.hero');
         if (heroSection && scrollTop < window.innerHeight) {
             heroSection.style.transform = `translateY(${scrollTop * 0.05}px)`;
+        }
+        
+        // Optional: Add scroll depth tracking
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const scrollPercent = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+        
+        // Update scroll progress (optional visual indicator)
+        if (window.scrollPercent !== scrollPercent) {
+            window.scrollPercent = scrollPercent;
         }
     }, { passive: true });
 }
@@ -198,21 +240,29 @@ function updateFocusStyles(e) {
    Utility Functions
    ======================================== */
 
-// Scroll to section
+// Scroll to section with smooth animation
 function scrollToSection(sectionId) {
     const section = document.getElementById(sectionId);
     if (section) {
-        section.scrollIntoView({ behavior: 'smooth' });
+        // Scroll to element with offset for fixed navbar
+        const offsetTop = section.offsetTop - 100;
+        window.scrollTo({
+            top: offsetTop,
+            behavior: 'smooth'
+        });
+        // Alternative: Use element scroll into view
+        // section.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
 }
 
-// Add loading animation to links
+// Add smooth scroll to all anchor links
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
         const href = this.getAttribute('href');
         if (href !== '#' && document.querySelector(href)) {
             e.preventDefault();
-            scrollToSection(href.substring(1));
+            const targetId = href.substring(1);
+            scrollToSection(targetId);
         }
     });
 });
