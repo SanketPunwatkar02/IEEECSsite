@@ -3,10 +3,527 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="IEEE Computer Society Student Chapter - Advancing Computing as a Science & Profession">
+    <meta name="theme-color" content="#00629B">
+    <title>IEEE CS Student Chapter</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
-    <p>hello everyone mayan
-    </p>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-brand">
+                <a href="#" class="logo">
+                    <svg class="ieee-logo" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="10" y="10" width="80" height="80" fill="none" stroke="#00629B" stroke-width="2"/>
+                        <text x="50" y="60" font-size="28" font-weight="bold" text-anchor="middle" fill="#00629B">IEEE</text>
+                    </svg>
+                    <span class="chapter-name">CS Student Chapter</span>
+                </a>
+            </div>
+            <div class="navbar-menu" id="navbarMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#committee" class="nav-link">Committee</a>
+                <a href="#events" class="nav-link">Events</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">IEEE Computer Society Student Chapter</h1>
+            <p class="hero-institution">Your Institution Name</p>
+            <p class="hero-tagline">Advancing Computing as a Science & Profession</p>
+            <div class="hero-cta">
+                <a href="#about" class="btn btn-primary">About Us</a>
+                <a href="#events" class="btn btn-secondary">Upcoming Events</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section id="intro" class="intro-section">
+        <div class="container">
+            <div class="intro-content">
+                <h2>Welcome to IEEE CS Student Chapter</h2>
+                <p>IEEE Computer Society is the world's leading computing membership organization and the trusted voice for computing professionals. Our Student Chapter is dedicated to fostering technical excellence, promoting innovation, and building a community of future computing leaders.</p>
+                <p>We organize technical workshops, seminars, and networking events to bridge the gap between academic learning and industry practice.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section id="stats" class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">150+</div>
+                    <div class="stat-label">Active Members</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">25+</div>
+                    <div class="stat-label">Events & Workshops</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">5</div>
+                    <div class="stat-label">Years Active</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">30+</div>
+                    <div class="stat-label">Technical Sessions</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Activity Section -->
+    <section id="featured" class="featured-section">
+        <div class="container">
+            <h2>Recent Highlights</h2>
+            <div class="featured-grid">
+                <article class="featured-card">
+                    <div class="card-date">January 2026</div>
+                    <h3>Advanced Web Development Workshop</h3>
+                    <p>Comprehensive workshop covering modern web technologies, best practices, and industry standards.</p>
+                    <a href="#" class="card-link">Learn More →</a>
+                </article>
+                <article class="featured-card">
+                    <div class="card-date">December 2025</div>
+                    <h3>AI & Machine Learning Seminar</h3>
+                    <p>Industry experts discuss the latest trends in AI, practical applications, and career opportunities.</p>
+                    <a href="#" class="card-link">Learn More →</a>
+                </article>
+                <article class="featured-card">
+                    <div class="card-date">November 2025</div>
+                    <h3>Cybersecurity Bootcamp</h3>
+                    <p>Hands-on session on network security, ethical hacking, and compliance frameworks.</p>
+                    <a href="#" class="card-link">Learn More →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2>About IEEE Computer Society</h2>
+                    <p>IEEE Computer Society is the leading organization for computing professionals, with over 60 years of history in advancing the theory and practice of computer engineering, science, and applications.</p>
+                    <p><strong>Our Mission:</strong> To be the leading, authoritative source of information, knowledge and expertise concerning the design, development, languages, management and applications of computers and computing technology.</p>
+                    
+                    <h3>Our Student Chapter</h3>
+                    <p>Our Student Chapter brings the IEEE Computer Society's vision to our campus, fostering a community of technically passionate students and providing opportunities for professional development, networking, and learning.</p>
+                    <p><strong>Vision:</strong> To create a dynamic platform for students to advance their technical knowledge, collaborate on innovative projects, and build connections with industry leaders.</p>
+                </div>
+                <div class="about-sidebar">
+                    <div class="faculty-advisor">
+                        <h3>Faculty Advisor</h3>
+                        <div class="advisor-card">
+                            <div class="advisor-name">Dr. [Name]</div>
+                            <div class="advisor-designation">Department of [Relevant Department]</div>
+                            <div class="advisor-email"><a href="mailto:advisor@example.com">advisor@example.com</a></div>
+                            <div class="advisor-phone">+91 XXXXX XXXXX</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Committee Section -->
+    <section id="committee" class="committee-section">
+        <div class="container">
+            <h2>Leadership Committee</h2>
+            <p class="section-subtitle">Meet the dedicated team leading our Student Chapter</p>
+            
+            <div class="committee-grid">
+                <!-- Faculty Advisor -->
+                <div class="committee-card faculty">
+                    <div class="card-image" style="background-color: #00629B;"></div>
+                    <div class="card-content">
+                        <h3>Dr. [Name]</h3>
+                        <p class="role">Faculty Advisor</p>
+                        <div class="card-meta">
+                            <a href="mailto:advisor@example.com" class="social-link">Email</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chairperson -->
+                <div class="committee-card">
+                    <div class="card-image" style="background-color: #f5f5f5;"></div>
+                    <div class="card-content">
+                        <h3>[Name]</h3>
+                        <p class="role">Chairperson</p>
+                        <div class="card-meta">
+                            <a href="#" class="social-link" title="LinkedIn">in</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vice Chair -->
+                <div class="committee-card">
+                    <div class="card-image" style="background-color: #f5f5f5;"></div>
+                    <div class="card-content">
+                        <h3>[Name]</h3>
+                        <p class="role">Vice Chairperson</p>
+                        <div class="card-meta">
+                            <a href="#" class="social-link" title="LinkedIn">in</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Secretary -->
+                <div class="committee-card">
+                    <div class="card-image" style="background-color: #f5f5f5;"></div>
+                    <div class="card-content">
+                        <h3>[Name]</h3>
+                        <p class="role">Secretary</p>
+                        <div class="card-meta">
+                            <a href="#" class="social-link" title="LinkedIn">in</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Joint Secretary -->
+                <div class="committee-card">
+                    <div class="card-image" style="background-color: #f5f5f5;"></div>
+                    <div class="card-content">
+                        <h3>[Name]</h3>
+                        <p class="role">Joint Secretary</p>
+                        <div class="card-meta">
+                            <a href="#" class="social-link" title="LinkedIn">in</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Treasurer -->
+                <div class="committee-card">
+                    <div class="card-image" style="background-color: #f5f5f5;"></div>
+                    <div class="card-content">
+                        <h3>[Name]</h3>
+                        <p class="role">Treasurer</p>
+                        <div class="card-meta">
+                            <a href="#" class="social-link" title="LinkedIn">in</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Technical Head -->
+                <div class="committee-card">
+                    <div class="card-image" style="background-color: #f5f5f5;"></div>
+                    <div class="card-content">
+                        <h3>[Name]</h3>
+                        <p class="role">Technical Head</p>
+                        <div class="card-meta">
+                            <a href="#" class="social-link" title="LinkedIn">in</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Events Head -->
+                <div class="committee-card">
+                    <div class="card-image" style="background-color: #f5f5f5;"></div>
+                    <div class="card-content">
+                        <h3>[Name]</h3>
+                        <p class="role">Events Head</p>
+                        <div class="card-meta">
+                            <a href="#" class="social-link" title="LinkedIn">in</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PR Head -->
+                <div class="committee-card">
+                    <div class="card-image" style="background-color: #f5f5f5;"></div>
+                    <div class="card-content">
+                        <h3>[Name]</h3>
+                        <p class="role">Public Relations Head</p>
+                        <div class="card-meta">
+                            <a href="#" class="social-link" title="LinkedIn">in</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design Head -->
+                <div class="committee-card">
+                    <div class="card-image" style="background-color: #f5f5f5;"></div>
+                    <div class="card-content">
+                        <h3>[Name]</h3>
+                        <p class="role">Design Head</p>
+                        <div class="card-meta">
+                            <a href="#" class="social-link" title="LinkedIn">in</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events-section">
+        <div class="container">
+            <h2>Events & Technical Activities</h2>
+            <p class="section-subtitle">Explore our upcoming workshops and past technical sessions</p>
+
+            <div class="events-tabs">
+                <button class="tab-btn active" data-tab="upcoming">Upcoming</button>
+                <button class="tab-btn" data-tab="past">Past Events</button>
+            </div>
+
+            <!-- Upcoming Events -->
+            <div id="upcoming" class="tab-content active">
+                <div class="events-list">
+                    <div class="event-card">
+                        <div class="event-header">
+                            <div class="event-date">
+                                <span class="date-day">15</span>
+                                <span class="date-month">Feb</span>
+                            </div>
+                            <div class="event-info">
+                                <h3>Cloud Computing & DevOps Workshop</h3>
+                                <p class="event-speaker">Speaker: Industry Expert</p>
+                            </div>
+                        </div>
+                        <p class="event-description">Learn modern cloud architectures, containerization, and DevOps practices. Hands-on session with live demonstrations.</p>
+                        <div class="event-meta">
+                            <span class="meta-item">📍 Auditorium / Online</span>
+                            <span class="meta-item">🕐 2:00 PM - 4:00 PM</span>
+                        </div>
+                    </div>
+
+                    <div class="event-card">
+                        <div class="event-header">
+                            <div class="event-date">
+                                <span class="date-day">22</span>
+                                <span class="date-month">Feb</span>
+                            </div>
+                            <div class="event-info">
+                                <h3>Artificial Intelligence in Practice</h3>
+                                <p class="event-speaker">Speaker: AI Research Professional</p>
+                            </div>
+                        </div>
+                        <p class="event-description">Discover practical applications of AI/ML in industry, real-world case studies, and emerging trends in deep learning.</p>
+                        <div class="event-meta">
+                            <span class="meta-item">📍 Lab Block 3</span>
+                            <span class="meta-item">🕐 3:00 PM - 5:00 PM</span>
+                        </div>
+                    </div>
+
+                    <div class="event-card">
+                        <div class="event-header">
+                            <div class="event-date">
+                                <span class="date-day">01</span>
+                                <span class="date-month">Mar</span>
+                            </div>
+                            <div class="event-info">
+                                <h3>Cybersecurity & Ethical Hacking</h3>
+                                <p class="event-speaker">Speaker: Security Consultant</p>
+                            </div>
+                        </div>
+                        <p class="event-description">Understanding network security, vulnerability assessment, and ethical hacking principles. CTF competition included.</p>
+                        <div class="event-meta">
+                            <span class="meta-item">📍 Computer Lab</span>
+                            <span class="meta-item">🕐 2:30 PM - 5:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Past Events -->
+            <div id="past" class="tab-content">
+                <div class="events-list">
+                    <div class="event-card past">
+                        <div class="event-header">
+                            <div class="event-date completed">
+                                <span class="date-day">10</span>
+                                <span class="date-month">Jan</span>
+                            </div>
+                            <div class="event-info">
+                                <h3>Full Stack Web Development</h3>
+                                <p class="event-speaker">Speaker: Senior Developer</p>
+                            </div>
+                        </div>
+                        <p class="event-description">Comprehensive overview of modern web development stack, frontend frameworks, backend services, and deployment strategies.</p>
+                        <div class="event-outcome">
+                            <strong>Learning Outcome:</strong> Participants learned React, Node.js integration, and database design patterns. 120+ students attended.
+                        </div>
+                    </div>
+
+                    <div class="event-card past">
+                        <div class="event-header">
+                            <div class="event-date completed">
+                                <span class="date-day">18</span>
+                                <span class="date-month">Dec</span>
+                            </div>
+                            <div class="event-info">
+                                <h3>Data Science & Analytics Seminar</h3>
+                                <p class="event-speaker">Speaker: Data Scientist from Tech Company</p>
+                            </div>
+                        </div>
+                        <p class="event-description">Exploring data science fundamentals, analytics tools, and industry applications in various domains.</p>
+                        <div class="event-outcome">
+                            <strong>Learning Outcome:</strong> Introduction to Python, Pandas, and visualization libraries. 85+ attendees engaged in Q&A session.
+                        </div>
+                    </div>
+
+                    <div class="event-card past">
+                        <div class="event-header">
+                            <div class="event-date completed">
+                                <span class="date-day">05</span>
+                                <span class="date-month">Nov</span>
+                            </div>
+                            <div class="event-info">
+                                <h3>Mobile App Development Workshop</h3>
+                                <p class="event-speaker">Speaker: App Developer</p>
+                            </div>
+                        </div>
+                        <p class="event-description">Building cross-platform mobile applications using modern frameworks and best practices.</p>
+                        <div class="event-outcome">
+                            <strong>Learning Outcome:</strong> Hands-on coding with Flutter and React Native. Participants completed 2 sample projects.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2>Event Gallery</h2>
+            <p class="section-subtitle">Moments from our technical events and activities</p>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" style="background-color: #e8f0f7;">
+                    <div class="gallery-placeholder">
+                        <span>Workshop Photo</span>
+                    </div>
+                    <p class="gallery-caption">Web Development Workshop - January 2026</p>
+                </div>
+                <div class="gallery-item" style="background-color: #e8f0f7;">
+                    <div class="gallery-placeholder">
+                        <span>Seminar Photo</span>
+                    </div>
+                    <p class="gallery-caption">AI & ML Seminar - December 2025</p>
+                </div>
+                <div class="gallery-item" style="background-color: #e8f0f7;">
+                    <div class="gallery-placeholder">
+                        <span>Event Photo</span>
+                    </div>
+                    <p class="gallery-caption">Cybersecurity Bootcamp - November 2025</p>
+                </div>
+                <div class="gallery-item" style="background-color: #e8f0f7;">
+                    <div class="gallery-placeholder">
+                        <span>Activity Photo</span>
+                    </div>
+                    <p class="gallery-caption">Committee Meeting - October 2025</p>
+                </div>
+                <div class="gallery-item" style="background-color: #e8f0f7;">
+                    <div class="gallery-placeholder">
+                        <span>Networking Event</span>
+                    </div>
+                    <p class="gallery-caption">Industry Networking Session - September 2025</p>
+                </div>
+                <div class="gallery-item" style="background-color: #e8f0f7;">
+                    <div class="gallery-placeholder">
+                        <span>Team Photo</span>
+                    </div>
+                    <p class="gallery-caption">Chapter Team - August 2025</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p class="section-subtitle">Connect with us through multiple channels</p>
+
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <h3>Official Email</h3>
+                    <p><a href="mailto:ieee.cs.chapter@institution.edu">ieee.cs.chapter@institution.edu</a></p>
+                </div>
+                <div class="contact-card">
+                    <h3>Location</h3>
+                    <p>Department of Computer Science & Engineering<br>
+                    [Institution Name]<br>
+                    [City, State - PIN Code]</p>
+                </div>
+                <div class="contact-card">
+                    <h3>Faculty Advisor</h3>
+                    <p><a href="mailto:advisor@example.com">advisor@example.com</a><br>
+                    +91 XXXXX XXXXX</p>
+                </div>
+                <div class="contact-card">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" title="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="#00629B">
+                                <path d="M20 0H4C1.8 0 0 1.8 0 4v16c0 2.2 1.8 4 4 4h16c2.2 0 4-1.8 4-4V4c0-2.2-1.8-4-4-4zM6 20H3V8h3v12zm-1.5-13.7c-1 0-1.8-.8-1.8-1.8s.8-1.8 1.8-1.8 1.8.8 1.8 1.8-.8 1.8-1.8 1.8zM21 20h-3v-6c0-1.6-.6-2.7-2-2.7-1.1 0-1.7.7-2 1.4-.1.2-.1.5-.1.8v6h-3V8h3v1.6c.5-.7 1.3-1.8 3.2-1.8 2.4 0 4.1 1.5 4.1 4.9v7.3z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" title="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="#00629B">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.17.057 1.805.27 2.227.451a3.6 3.6 0 011.3.844c.404.404.645.776.844 1.299.18.422.394 1.058.451 2.227.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.057 1.17-.27 1.805-.451 2.227a3.6 3.6 0 01-.844 1.3c-.404.404-.776.645-1.299.844-.422.18-1.058.394-2.227.451-1.266.058-1.646.07-4.85.07s-3.584-.012-4.85-.07c-1.17-.057-1.805-.27-2.227-.451a3.6 3.6 0 01-1.3-.844c-.404-.404-.645-.776-.844-1.299-.18-.422-.394-1.058-.451-2.227-.058-1.266-.07-1.646-.07-4.85s.012-3.584.07-4.85c.057-1.17.27-1.805.451-2.227a3.6 3.6 0 01.844-1.3c.404-.404.776-.645 1.299-.844.422-.18 1.058-.394 2.227-.451 1.266-.058 1.646-.07 4.85-.07zm0-2.163C8.741 0 8.332.012 7.052.07 5.77.127 4.902.325 4.151.617a5.756 5.756 0 00-2.08 1.353 5.757 5.757 0 00-1.353 2.08C.325 4.902.127 5.77.07 7.052.012 8.332 0 8.741 0 12s.012 3.668.07 4.948c.057 1.282.255 2.15.547 2.901a5.756 5.756 0 001.353 2.08 5.757 5.757 0 002.08 1.353c.75.292 1.619.49 2.901.547 1.28.058 1.689.07 4.948.07s3.668-.012 4.948-.07c1.282-.057 2.15-.255 2.901-.547a5.756 5.756 0 002.08-1.353 5.757 5.757 0 001.353-2.08c.292-.75.49-1.619.547-2.901.058-1.28.07-1.689.07-4.948s-.012-3.668-.07-4.948c-.057-1.282-.255-2.15-.547-2.901a5.757 5.757 0 00-1.353-2.08 5.757 5.757 0 00-2.08-1.353C19.098.325 18.23.127 16.948.07 15.668.012 15.259 0 12 0z"/>
+                                <path d="M12 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zm0 10.162a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 11-2.88 0 1.44 1.44 0 012.88 0z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>IEEE Computer Society</h4>
+                    <p>Advancing computing as a science and profession globally.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#committee">Committee</a></li>
+                        <li><a href="#events">Events</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">IEEE CS Official</a></li>
+                        <li><a href="#">Student Membership</a></li>
+                        <li><a href="#">Publications</a></li>
+                        <li><a href="#">Volunteer</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 IEEE Computer Society Student Chapter. All rights reserved.</p>
+                <p><a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
